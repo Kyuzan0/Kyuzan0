@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190">
+<rect width="900" height="190" rx="18" fill="#eff6ff"/>
+<g fill="none" stroke="#1262ad" stroke-width="2">
+<path opacity='.38' d='M490 15 C645 15 690 175 900 175'/> <path opacity='.38' d='M490 24 C645 24 690 166 900 166'/> <path opacity='.38' d='M490 33 C645 33 690 157 900 157'/> <path opacity='.38' d='M490 42 C645 42 690 148 900 148'/> <path opacity='.38' d='M490 51 C645 51 690 139 900 139'/> <path opacity='.38' d='M490 60 C645 60 690 130 900 130'/> <path opacity='.38' d='M490 69 C645 69 690 121 900 121'/> <path opacity='.38' d='M490 78 C645 78 690 112 900 112'/> <path opacity='.38' d='M490 87 C645 87 690 103 900 103'/> <path opacity='.38' d='M490 96 C645 96 690 94 900 94'/> <path opacity='.38' d='M490 105 C645 105 690 85 900 85'/> <path opacity='.38' d='M490 114 C645 114 690 76 900 76'/> <path opacity='.38' d='M490 123 C645 123 690 67 900 67'/> <path opacity='.38' d='M490 132 C645 132 690 58 900 58'/> <path opacity='.38' d='M490 141 C645 141 690 49 900 49'/> <path opacity='.38' d='M490 150 C645 150 690 40 900 40'/> <path opacity='.38' d='M490 159 C645 159 690 31 900 31'/> <path opacity='.38' d='M490 168 C645 168 690 22 900 22'/>
+<path stroke-width="11" stroke-linecap="round" d="M52 64v62m43-62L53 98m13-10 32 38"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#10294a">
+<text x="138" y="96" font-size="54" font-weight="700">Julyanto</text>
+<text x="141" y="132" font-size="22">Software developer · Indonesia</text>
+</g></svg>
